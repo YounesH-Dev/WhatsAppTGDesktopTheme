@@ -1,4 +1,4 @@
-&lt;div dir=&quot;rtl&quot;&gt;
+
 
 # تم واتساپ برای تلگرام دسکتاپ (WhatsApp Theme for Telegram Desktop)
 
@@ -22,4 +22,4 @@
 
 اگر فقط والپیپر را به‌تنهایی نیاز دارید، می‌توانید فایل `whatsapp-wallpaper.jpg` را از همین مخزن دانلود کرده و از بخش **Chat Settings ← Chat wallpaper ← Choose from file** انتخاب کنید.
 
-&lt;/div&gt;
+
